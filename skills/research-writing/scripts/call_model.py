@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --managed-python
 """Send one scoped revision request to an OpenAI-compatible provider."""
 
 from __future__ import annotations

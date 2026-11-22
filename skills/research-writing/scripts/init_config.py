@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --managed-python
 """Create a safe, editable research-writing configuration template."""
 
 from __future__ import annotations

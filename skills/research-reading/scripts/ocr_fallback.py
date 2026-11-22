@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --managed-python
 """OCR a PDF or image only as an explicit fallback, retaining page mapping."""
 
 from __future__ import annotations

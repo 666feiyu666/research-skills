@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --managed-python
 """Inspect or extract a PDF text layer while retaining 1-based page mapping."""
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ def extract_pages(path: Path) -> list[dict]:
         from pypdf import PdfReader
     except ImportError as exc:
         raise PDFDependencyError(
-            "pypdf is required for PDF text extraction; install with `python -m pip install pypdf`"
+            "pypdf is required for PDF text extraction; invoke this script with `uv run --managed-python --isolated --with pypdf scripts/pdf_text.py ...`"
         ) from exc
     reader = PdfReader(str(path))
     pages: list[dict] = []

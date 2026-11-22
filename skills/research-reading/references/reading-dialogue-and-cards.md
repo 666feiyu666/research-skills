@@ -24,7 +24,7 @@ Keep substantive reconstruction and semantic development moving forward. Reading
 
 Distinguish an intrinsic qualification from a reading-operation boundary. An intrinsic qualification changes the source claim or interpretation if removed and stays with that claim. A reading-operation boundary describes how the agent read, what the artifact covers, or how far the artifact may be used and belongs only in the dedicated section. Preserve source-specific uncertainty locally when it directly changes a claim; do not use it to reintroduce a general coverage disclaimer into the prose.
 
-Use separate files. A “researcher processing” section appended to a source record is still a role violation. When a card request follows substantive multi-turn dialogue, treat it as checkpoint authorization for the three linked roles unless the researcher explicitly requests card-only. Before substantive dialogue, a direct card request does not authorize inventing a session.
+Use separate files. A “researcher processing” section appended to a source record is still a role violation. When a card request follows substantive multi-turn dialogue, treat the source record, session, and selected card as one standardized checkpoint bundle rather than three separately authorized products. Create and link all three roles in one pass unless the researcher explicitly overrides the convention. Before substantive dialogue, a direct card request does not authorize inventing a session.
 
 When “reading note” is ambiguous, route by context: after a substantive dialogue it usually means a reading session; a request to register or create a home page for a paper/book means a source record; a request for the essence or key question means a card. Ask one focused question if the intended role remains unclear. A requested durable author-summary is not automatically a source record; keep it in a requested session or create a distinct processed note when explicitly requested.
 
@@ -78,7 +78,7 @@ When an earlier answer would mislead later reading, append a concise correction 
 
 ## Card selection
 
-Card creation is optional, but when a selected card arises from substantive dialogue it is created together with session preservation and source-record maintenance at the same checkpoint. A direct card request after such dialogue confirms the checkpoint and authorizes this three-artifact bundle unless the researcher says card-only. Save and link the three roles in one pass; do not defer session preservation or card-making to a later round. Propose candidates only when they would improve later retrieval; create a card directly when the researcher requests one. For each proposed candidate, give:
+Card creation is optional, but when a selected card arises from substantive dialogue it is created together with session preservation and source-record maintenance at the same checkpoint. A direct card request after such dialogue confirms the checkpoint and invokes this standardized three-artifact bundle unless the researcher explicitly overrides the convention. Save and link the three roles in one pass; do not defer session preservation or card-making to a later round. Propose candidates only when they would improve later retrieval; create a card directly when the researcher requests one. For each proposed candidate, give:
 
 - proposed title;
 - proposed type;

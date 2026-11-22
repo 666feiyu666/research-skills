@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --managed-python
 """Normalize and exactly deduplicate tagged research notes from JSON.
 
 Input is a JSON array of objects with kind, text, and optional source/topics,

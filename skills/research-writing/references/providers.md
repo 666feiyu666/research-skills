@@ -37,7 +37,7 @@ Do not add an `api_key` field. The client rejects plaintext keys in TOML. It fir
 After setting the default provider and model in the config, a routine call only needs the changing input and output paths:
 
 ```bash
-python3 scripts/call_model.py \
+uv run --managed-python scripts/call_model.py \
   --input note.md \
   --output note.openai.md
 ```
@@ -45,7 +45,7 @@ python3 scripts/call_model.py \
 For Qwen:
 
 ```bash
-python3 scripts/call_model.py \
+uv run --managed-python scripts/call_model.py \
   --provider qwen \
   --base-url "YOUR_WORKSPACE_AND_REGION_COMPATIBLE_MODE_BASE" \
   --model MODEL_ID \

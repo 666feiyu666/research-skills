@@ -1,6 +1,6 @@
 ---
 name: research-review
-description: Review an academic proposal, paper, or manuscript for its current reader, stage, argument, evidence, method, venue fit, or submission readiness. Use for developmental review, supervisor-readable assessment, venue calibration, editor or peer-review simulation, and prioritized revision advice. Review by default rather than drafting or revising; use research-writing for authorized manuscript changes and for authorial critical reviews of books, articles, theories, or other sources.
+description: "Review an academic proposal, paper, or manuscript for its current reader, stage, argument, evidence, method, venue fit, or submission readiness. Use for developmental review, supervisor-readable assessment, venue calibration, editor or peer-review simulation, and prioritized revision advice. This is a strictly read-only capability: do not draft, rewrite, revise, or modify files. Proposal development and revision belong to research-proposal; paper or study development and revision belong to research-writing; authorial critical reviews of books, articles, theories, or other sources also belong to research-writing."
 ---
 
 # Research Review
@@ -57,7 +57,9 @@ Use calibrated conclusions such as `ready for this purpose`, `ready with minor r
 
 ## Boundary with Revision
 
-Review is read-only by default. Do not rewrite passages or modify files unless the same request explicitly authorizes revision. When review and revision are both requested, keep the diagnosis visible, apply `research-writing` to substantive changes, `research-language-editing` to English language-only changes, or `research-language-editing-zh` to Chinese language-only changes, and report what was changed rather than treating review as implicit permission.
+Review is strictly read-only. Do not rewrite passages, apply revisions, or modify any file or supplied material under this skill, even when the request also asks for revision. Return the diagnosis, priorities, and revision criteria as the review product.
+
+Revision is a separate capability selected by the target artifact: proposal development or revision belongs to `research-proposal`; paper or study development and substantive revision belong to `research-writing`; English language-only editing belongs to `research-language-editing`; Chinese language-only editing belongs to `research-language-editing-zh`. A review outcome never authorizes those capabilities to edit files or materials. Use them only for separately authorized revision work, and keep that work distinct from the review.
 
 Treat the reconstructed paper, review outcome, priorities, and venue comparison as researcher-reviewable. Never invent sources, reviewer consensus, venue rules, evidence, or acceptance likelihood.
 

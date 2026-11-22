@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --managed-python
 """Conservatively clean page-mapped JSON produced by pdf_text or OCR."""
 
 from __future__ import annotations
