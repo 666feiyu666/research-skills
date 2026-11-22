@@ -1,11 +1,13 @@
 ---
 name: research-review
-description: Review an academic proposal, paper, or manuscript for its current reader, stage, argument, evidence, method, venue fit, or submission readiness. Use for developmental review, supervisor-readable assessment, venue calibration, editor or peer-review simulation, and prioritized revision advice. Review by default rather than drafting or revising; use research-writing for authorized changes to the manuscript itself.
+description: Review an academic proposal, paper, or manuscript for its current reader, stage, argument, evidence, method, venue fit, or submission readiness. Use for developmental review, supervisor-readable assessment, venue calibration, editor or peer-review simulation, and prioritized revision advice. Review by default rather than drafting or revising; use research-writing for authorized manuscript changes and for authorial critical reviews of books, articles, theories, or other sources.
 ---
 
 # Research Review
 
 Evaluate the designated manuscript at the standard appropriate to its present purpose. Reconstruct the strongest plausible paper before criticizing it, and distinguish writing problems from research problems.
+
+This skill evaluates a manuscript. Writing a compact or extended critical review about a book, article, theory, or other designated source belongs to `research-writing`, even when the requested Chinese product is called a “简评” or “长评”.
 
 ## Review Context
 

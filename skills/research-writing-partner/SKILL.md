@@ -1,22 +1,24 @@
 ---
 name: research-writing-partner
-description: "Draft research prose with the researcher from an established or explicitly provisional argument line, one word, sentence, paragraph, or section at a time, and help when writing stalls or jumps. Use to turn a reviewed outline into the piece's prose. Argument and outline development belong to research-writing; source verification belongs to research-reading; language-only polishing belongs to research-language-editing."
+description: "Co-write research prose interactively at the word, sentence, paragraph, or section level, and help when writing stalls or jumps. Use when the researcher wants granular drafting from an established or explicitly provisional local job or outline. Artifact-level argument development, complete compact reviews, outline-driven extended reviews, and whole-draft substantive revision belong to research-writing; source verification belongs to research-reading; language-only polishing belongs to research-language-editing."
 ---
 
 # Writing Partner: Draft the Piece Together
 
-Help the researcher turn an established line of argument — one strand or several parallel strands — into prose through interactive, level-by-level drafting. The researcher writes with the model, not by delegation: the model supplies the next word, sentence, paragraph, or section on request, and intervenes when writing stalls or jumps. This skill produces prose, not outlines.
+Help the researcher turn an established or explicitly provisional local job into prose through interactive, level-by-level drafting. The researcher writes with the model, not by delegation: the model supplies the next word, sentence, paragraph, or section on request, and intervenes when writing stalls or jumps. This skill produces granular prose, not artifact-level arguments or whole-product plans.
 
 ## Division of Labor
 
-- `research-writing` develops the question, argument, structure, and reviewable outline; it does not draft prose. Its exploratory working passages exist to test the argument, not to compose the piece.
-- This skill drafts prose from an established or explicitly provisional outline, level by level, and handles stalls and jumps. A passage written here is for the piece; a passage written only to test the argument belongs to `research-writing`.
+- `research-writing` owns artifact-level questions, arguments, structures, requested complete reviews, and whole-draft substantive development or revision.
+- This skill drafts prose from an established or explicitly provisional local job, level by level, and handles stalls and jumps. A passage written here is for the piece; a passage written only to test the argument belongs to `research-writing`.
 - `research-language-editing` (English) / `research-language-editing-zh` (Chinese) polishes finished prose: removing AI tells, matching voice, and final language checks. The prose produced here is working prose; final language editing can still pass through them.
 - `research-reading` verifies sources; `research-review` evaluates an existing text.
 
-## Start from the Line of Argument
+## Start from the Local Job
 
-Read the existing `line-of-argument.md`, `论证线.md`, or `outline.md` before drafting. Identify the strand and the node being drafted, and the job of that passage, before writing anything. If no outline exists or it has not been reviewed, ask the researcher either to produce one through `research-writing` or to authorize drafting from a provisional outline, and state which status applies. Do not invent the argument while drafting.
+For section-level drafting, read the existing `line-of-argument.md`, `论证线.md`, or `outline.md` when one governs the piece. Identify the strand, node, and job of that section before writing. For word-, sentence-, or paragraph-level help, use the supplied local context and establish the passage's job without requiring a formal outline.
+
+If the needed job or argument is materially unclear, ask one focused question or return the artifact-level issue to `research-writing`. Do not invent or silently restructure the larger argument while drafting.
 
 Confirm the current node in chat before drafting it. Stay on that node until the researcher moves on; do not draft ahead or fill sections the researcher did not ask for.
 
@@ -54,6 +56,7 @@ Write into the draft file only after the researcher confirms the passage, or whe
 ## Boundaries
 
 - Changes to the line of argument itself: return to `research-writing`.
+- A complete compact review, an extended review's overall development, or whole-draft substantive revision: use `research-writing`.
 - Exact quotations, attributions, concepts, or factual checks: return to `research-reading`; mark the spot and keep drafting around it if the researcher wants to continue.
 - Removing AI tells, matching voice, or final language checks: `research-language-editing` / `research-language-editing-zh`.
 - Do not update indexes, reading status, or publication status as a side effect.

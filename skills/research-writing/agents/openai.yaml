@@ -1,4 +1,4 @@
 interface:
   display_name: "Research Thinking & Writing"
-  short_description: "从研究材料发展论证，并让论证模型与正文在写作中相互校正"
-  default_prompt: "使用 $research-writing 从我指定的材料发展论证；需要正文时，让简洁的论证模型与正文相互检验并同步修订。"
+  short_description: "从指定材料发展论证、起草简评与长评，并实质修订研究文本"
+  default_prompt: "使用 $research-writing 从我指定的材料发展论证或起草简评、长评，让工作结构与正文按任务体量相互校正。"
