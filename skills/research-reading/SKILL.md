@@ -67,7 +67,7 @@ A strategy does not by itself authorize a durable artifact. Whole-work outlining
 
 When the researcher asks to read a work in Zotero, use the local Zotero route to resolve a unique item, inspect its attachments, and obtain the selected file or indexed text. Treat collection paths as mutable and preserve stable item and attachment keys when useful. Do not silently choose among different editions or translations.
 
-Attachment metadata or indexed text establishes access provenance, not full-text verification. Promote a source to `full-text verified` only after checking the resolved file or relevant passages. For PDFs, inspect the native text layer first; use `scripts/pdf_text.py` when helpful and `scripts/ocr_fallback.py` only when extraction is missing or unreliable.
+Attachment metadata or indexed text establishes access provenance, not full-text verification. Promote a source to `full-text verified` only after checking the resolved file or relevant passages. For PDFs, inspect the native text layer first and use `scripts/pdf_text.py` when helpful. When a scanned or mixed-content PDF needs OCR or a reusable searchable surrogate, read [Persistent Derived Text Store](references/derived-text-store.md) and use the `ocr-scanned-pdf` skill. Do not create a second OCR route from this skill.
 
 ## Reading Dialogue
 

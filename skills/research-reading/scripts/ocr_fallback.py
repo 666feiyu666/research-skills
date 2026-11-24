@@ -1,5 +1,9 @@
 #!/usr/bin/env -S uv run --managed-python
-"""OCR a PDF or image only as an explicit fallback, retaining page mapping."""
+"""Legacy Tesseract fallback retained for old callers, not research-reading routing.
+
+New reading workflows use the ocr-scanned-pdf skill so persistent derivatives share
+one page-marked text and manifest contract.
+"""
 
 from __future__ import annotations
 
@@ -56,6 +60,10 @@ def ocr_image(path: Path, languages: str) -> list[dict]:
 
 
 def main() -> int:
+    print(
+        "ocr_fallback: deprecated for research-reading; use ocr-scanned-pdf for new work",
+        file=sys.stderr,
+    )
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path)
     parser.add_argument("-o", "--output", type=Path, required=True)

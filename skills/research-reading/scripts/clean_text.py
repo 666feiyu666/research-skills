@@ -1,5 +1,5 @@
 #!/usr/bin/env -S uv run --managed-python
-"""Conservatively clean page-mapped JSON produced by pdf_text or OCR."""
+"""Conservatively clean page-mapped JSON produced by pdf_text or legacy extractors."""
 
 from __future__ import annotations
 

@@ -8,6 +8,7 @@
 - Publication or container:
 - Access route: user supplied / project file / Zotero / online source
 - Zotero identifiers, if applicable: item key / attachment key
+- Searchable text surrogate, if present: `local-derived:...` / method / PDF-page coverage; machine-extracted text is not citation-ready
 - Evidence state: discovered / bibliographically verified / abstract or preview verified / full-text verified / secondary-only
 - Access or processing limitations:
 
