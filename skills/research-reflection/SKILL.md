@@ -39,7 +39,7 @@ When the basis is sparse, keep the reflection exploratory rather than refusing i
 
 Default to live reflective dialogue. Save a reflection only when the researcher explicitly requests a durable checkpoint.
 
-A project reflection belongs with the relevant project's canonical materials. A sustained researcher-development reflection belongs at the workspace level rather than inside one project. If both are preserved, keep their roles distinguishable and link the concrete basis without building an automatic cumulative profile.
+Before saving, read [Reflection Artifacts and Storage](references/artifacts-and-storage.md). A project reflection and a researcher-development reflection are distinct durable roles. A live dialogue may connect both; when the researcher asks to preserve a substantively integrated reflection, use the linked-pair convention defined there unless they request another form.
 
 Do not silently revise a proposal, paper, outline, research question, method, project status, task list, personal preference, or memory. A suggested development direction is an invitation for later inquiry, not a scheduled task or confirmed commitment.
 
