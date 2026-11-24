@@ -26,7 +26,6 @@ Record only what helps recover the reflection:
 - artifact type, date, scope, and review state;
 - the reflective question or starting intuition;
 - a compact source digest sufficient to understand the reflection if the original conversation or artifact becomes unavailable;
-- source locators such as a chat identifier when available, treated as provenance rather than preserved content;
 - the current understanding and its degree of certainty;
 - consequential changes, tensions, limits, or alternatives;
 - open questions or a possible development direction;
