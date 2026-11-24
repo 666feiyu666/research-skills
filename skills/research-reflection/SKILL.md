@@ -1,6 +1,6 @@
 ---
 name: research-reflection
-description: Reflect on either a designated research project or phase—its limitations, feasibility, coherence, evidence, method, scope, and consequential changes—or the researcher's developing independent research practice—how they form questions, use theory and materials, handle uncertainty, and understand their capacities, tendencies, and growth edges. Use for staged project reflection, researcher-development reflection, or an explicit connection between both. Do not use for manuscript review, source-based reflective essays, primary-material analysis, project-status reporting, psychological profiling, or automatic revision and project management.
+description: Reflect on either a designated research project or phase—its limitations, feasibility, coherence, evidence, method, scope, and consequential changes—or the researcher's developing independent research practice—how they form questions, use theory and materials, handle uncertainty, and understand their capacities, tendencies, and growth edges. Use either mode independently or relate their separate outputs when both are requested. Do not use for manuscript review, source-based reflective essays, primary-material analysis, project-status reporting, psychological profiling, or automatic revision and project management.
 ---
 
 # Research Reflection
@@ -11,9 +11,8 @@ Help the researcher understand both the research underway and their evolving way
 
 - `project-reflection` — examine a designated study or phase: what has been done, what changed, what remains limited or feasible, and how its question, scope, materials, method, evidence, and claims fit together.
 - `researcher-development` — explore how the researcher tends to form problems, work between theory and materials, respond to uncertainty or resistance, exercise independent judgment, and develop research capacities.
-- `integrated-reflection` — begin with the specific research when useful, then consider what it may reveal about the researcher's practice; keep the two levels distinguishable.
 
-Use only the level or connection the researcher wants. Do not make every project reflection a judgment about the researcher.
+Use either mode independently. When the researcher wants both, conduct both reflections while keeping their judgments distinct; saved outputs may link to each other. Do not make every project reflection a judgment about the researcher.
 
 Researcher-development reflection may begin from an intuition, self-description, unease, aspiration, or loosely stated tendency. Do not require an example before engaging. Concrete episodes and repeated patterns can later refine or challenge the reflection; they increase confidence but are not an entry condition.
 
@@ -39,7 +38,7 @@ When the basis is sparse, keep the reflection exploratory rather than refusing i
 
 Default to live reflective dialogue. Save a reflection only when the researcher explicitly requests a durable checkpoint.
 
-Before saving, read [Reflection Artifacts and Storage](references/artifacts-and-storage.md). A project reflection and a researcher-development reflection are distinct durable roles. A live dialogue may connect both; when the researcher asks to preserve a substantively integrated reflection, use the linked-pair convention defined there unless they request another form.
+Before saving, read [Reflection Artifacts and Storage](references/artifacts-and-storage.md). A project reflection and a researcher-development reflection are distinct durable roles. A live dialogue may connect both; when both are saved, make each independently intelligible and link them when the relationship matters.
 
 Do not silently revise a proposal, paper, outline, research question, method, project status, task list, personal preference, or memory. A suggested development direction is an invitation for later inquiry, not a scheduled task or confirmed commitment.
 

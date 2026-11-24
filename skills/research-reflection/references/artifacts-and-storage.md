@@ -9,15 +9,13 @@ Read this reference only when the researcher asks to preserve a reflection.
 
 Live dialogue may move between the two. Keep durable roles separate so a project remains intelligible without becoming a researcher profile, and researcher development can draw on more than one project.
 
-The three dialogue modes do not create three durable artifact roles. `integrated-reflection` describes a reflective movement across both levels, not a third kind of record.
-
-- For a project-only checkpoint, exclude claims about the researcher's enduring capacities or identity.
+- For a project checkpoint, exclude claims about the researcher's enduring capacities or identity.
 - For a researcher-development checkpoint, use project material as a basis when relevant, but do not turn the note into a project assessment or action plan.
-- For an integrated checkpoint, keep project judgments and researcher-development interpretations distinguishable even when they inform each other.
+- The two modes may be requested and saved independently. When both matter, create two self-contained records and relate them directly; do not introduce a third reflection mode or artifact role.
 
-## Authorization and integrated checkpoints
+## Authorization and related checkpoints
 
-Saving one level authorizes only that artifact. When both levels are substantive and the researcher asks to preserve the whole integrated reflection, create a linked pair in the same checkpoint: one project reflection and one researcher-development reflection. Do not create an empty second file when the other level is only incidental. The researcher may request one integrated file instead.
+Saving one mode authorizes only that artifact. When the researcher asks to preserve both, create one project reflection and one researcher-development reflection. Each must stand on its own; link them when the relationship helps interpretation. Do not create an empty second file when the other level is only incidental.
 
 Use the collaboration language unless the researcher specifies another language. A saved reflection remains `agent-proposed` until the researcher accepts or revises its substantive account.
 
@@ -27,13 +25,14 @@ Record only what helps recover the reflection:
 
 - artifact type, date, scope, and review state;
 - the reflective question or starting intuition;
-- designated conversations or artifacts used as its basis, including a chat identifier when relevant;
+- a compact source digest sufficient to understand the reflection if the original conversation or artifact becomes unavailable;
+- source locators such as a chat identifier when available, treated as provenance rather than preserved content;
 - the current understanding and its degree of certainty;
 - consequential changes, tensions, limits, or alternatives;
 - open questions or a possible development direction;
 - a direct link to the paired reflection when one exists.
 
-Do not copy an entire chat, produce a progress report, or force a fixed heading template. Preserve the researcher's wording when it carries the reflective center, and mark model reconstruction where confusion would otherwise result.
+Compress the source selectively: preserve the starting position, decisive corrections or turns, and the distinctions or unresolved questions on which the reflection depends. Do not copy an entire chat, produce a progress report, or force a fixed heading template. Preserve the researcher's wording when it carries the reflective center, and mark model reconstruction where confusion would otherwise result.
 
 ## Storage
 
