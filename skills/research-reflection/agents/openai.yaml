@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Reflection"
+  short_description: "反思具体研究，并发展对自身独立研究方式与能力的认识"
+  default_prompt: "使用 $research-reflection 反思我指定的研究阶段或研究实践，区分项目层判断与研究者能力发展的认识。"
