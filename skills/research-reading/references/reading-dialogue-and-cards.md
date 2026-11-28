@@ -114,6 +114,14 @@ A knowledge card should remain intelligible after the conversation has been forg
 
 Do not turn a model inference into settled knowledge. If the proposed unit is not yet adequately supported or researcher-shaped, continue the dialogue or use a question card.
 
+## Rereading, challenge, and revision
+
+A reviewed card is a current reusable formulation, not a final authority over later reading. New passages, a changed interpretation, or a researcher's challenge invite comparison with the existing card; they do not automatically require rewriting it. Revisit the card's actual claim, the inspected source and locators, the new evidence or objection, and the card's source-reconstruction or conceptual-transfer direction. Identify whether the issue is a source error, a missing qualification, a defensible alternative interpretation, or a changed researcher judgment.
+
+Give the earlier formulation a fair defense when its source support remains stronger, with the relevant passage or reasoning. Explain a warranted correction just as plainly. The researcher decides which interpretation or semantic center to retain, revise, or suspend; an agent cannot turn a researcher interpretation into an attributed source claim when the source does not support it. If disagreement remains consequential, keep its status visible rather than silently treating either reading as settled.
+
+Revise the existing card in place when a change is accepted or directly requested and can be represented faithfully. Preserve the reason and relevant locator in the card or its linked session when later readers need them to understand the change; do not create a routine version series or rewrite the historical session. Any material agent revision is again researcher-reviewable, even if the previous version was reviewed. Update navigation and review state as required by the project.
+
 ## Question cards
 
 A question card preserves an open problem as a productive entrance. It should state:

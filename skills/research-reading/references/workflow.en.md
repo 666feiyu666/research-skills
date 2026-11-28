@@ -33,3 +33,7 @@ Treat live reading dialogue as transient. Propose a checkpoint only when a coher
 At an approved checkpoint, save the session and handle card selection in the same pass rather than two round-trips. Offer card candidates only when useful, giving a proposed title, direction, type, and one-sentence reason, then let the researcher accept, reject, rename, retype, merge, split, or defer them. Before drafting a card, use the researcher's already expressed semantic center; if none is clear, ask one focused construction question. A session, card, or synthesis does not automatically change the researcher's project position or draft.
 
 For a card, name its direction (`source reconstruction` or `conceptual transfer`) separately from its type (`knowledge-card` or `question-card`). In a transfer, show what the source establishes, why its concept is brought to the new object, and which resulting claims still need independent evidence.
+
+A reviewed card remains open to rereading. When the researcher challenges it, compare the old claim with the source and new evidence; defend it when warranted, explain corrections when warranted, and return any material agent revision for review.
+
+The researcher may begin synthesis dialogue from several works or cards by posing a connecting question. Use cards to recover prior readings, check consequential source claims against the inspected passages, and save a synthesis note only on request or an accepted checkpoint. A saved note remains reviewable and does not establish a project position by itself.

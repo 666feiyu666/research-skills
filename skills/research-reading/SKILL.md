@@ -1,6 +1,6 @@
 ---
 name: research-reading
-description: Discover, retrieve, verify, closely read, discuss, and synthesize scholarly literature, including sources resolved through Zotero. Use for bibliographic discovery, evidence-state checks, source-grounded reading dialogue, compact source records, optional sessions or semantic cards (source reconstruction or conceptual transfer), and cross-source synthesis. Do not use to organize the Zotero library, analyze primary research objects, choose the researcher's position, draft manuscript prose, or manage project progress.
+description: Discover, retrieve, verify, closely read, discuss, and synthesize scholarly literature, including sources resolved through Zotero. Use for bibliographic discovery, evidence-state checks, source-grounded reading dialogue, compact source records, optional sessions or semantic cards (source reconstruction or conceptual transfer), and dialogue-led synthesis across works or cards. Do not use to organize the Zotero library, analyze primary research objects, choose the researcher's position, draft manuscript prose, or manage project progress.
 ---
 
 # Research Reading
@@ -49,7 +49,7 @@ Treat language tracks as separate dialogue provenance. Do not merge reading sess
 - `source-record`: maintain a compact work-level index of identity, access, actual coverage, and links to existing reading artifacts;
 - `session`: preserve an authorized chronological checkpoint from a substantive reading dialogue;
 - `knowledge-card` or `question-card`: preserve one researcher-selected semantic unit or unresolved question, either about the source or about a reasoned transfer of its concepts;
-- `synthesis`: compare sources around an explicit question without erasing differences or evidence states.
+- `synthesis`: develop relations across designated works or cards through dialogue around an organizing question, without erasing differences or evidence states;
 
 Combine modes only when the request calls for them.
 
@@ -97,7 +97,7 @@ Create only the substantive artifacts the researcher requests or clearly authori
 
 When an authorized write creates, moves, or renames a durable reading artifact, keep the same work's canonical source record and direct backlinks synchronized as mechanical navigation maintenance. If the project requires a work-level source record and none exists, create the minimal record from verified source identity, actual coverage, artifact links, review state, and dates. This maintenance is part of the authorized write; it does not authorize a new interpretation, card, session, synthesis, project application, research-position change, draft revision, or project-status update.
 
-Before creating, revising, relocating, or indexing a source record, reading session, knowledge card, or question card, read [Source Records, Reading Sessions, and Semantic Cards](references/reading-dialogue-and-cards.md). Use its storage, backlink, and maintenance rules together with the current project's canonical artifact policy.
+Before creating, revising, relocating, or indexing a source record, reading session, knowledge card, or question card, read [Source Records, Reading Sessions, and Semantic Cards](references/reading-dialogue-and-cards.md). Use its storage, backlink, revision, and maintenance rules together with the current project's canonical artifact policy. For synthesis dialogue or a requested durable synthesis note, read [Dialogue-Led Synthesis Notes](references/synthesis-notes.md).
 
 Keep the roles distinct:
 
@@ -106,7 +106,7 @@ Keep the roles distinct:
 - a `knowledge-card` owns one researcher-selected stable relation, either reconstructed from the source or developed through an explicit, reviewable conceptual transfer;
 - a `question-card` owns one consequential unresolved question in either direction, current support, and a concrete route back into inquiry;
 - a `processed-note` is an explicitly requested thematic working document;
-- a `synthesis` compares several sources around a stated organizing question.
+- a `synthesis` relates designated works or cards around a stated organizing question; when saved, it is a reviewable synthesis note, not a project position;
 
 Keep the forward movement of every live answer and durable reading artifact free of defensive hedging and expository meta-discourse ("this is not to say…", "it should be noted that…"). When reading basis, coverage, evidence state, access or processing constraints, non-claims, or unresolved unit-level limits must be stated, route them to one dedicated section, normally titled `Reading basis and limits`; do not restate them in an opening, transition, or conclusion. Keep inline only a qualification intrinsic to the source claim or interpretation—one whose removal would change that claim. Omit the limits section when there is no consequential limit to record. Preserve specific source errors and local interpretive uncertainty where they directly affect the claim.
 
@@ -121,11 +121,11 @@ Templates in `templates/` and format references are optional. Select their local
 3. Verify access before claiming coverage. Mark OCR, translation, excerpt, preview, or secondary-source limits.
 4. Read only what the question and requested coverage require.
 5. Reconstruct relevant content with locators and distinguish evidence from interpretation.
-6. In cross-source work, state the comparison line and preserve disagreements, edition differences, and unresolved conflicts.
+6. In synthesis, state the organizing question and comparison line; preserve disagreements, edition differences, and unresolved conflicts. Treat cards as routes to prior understanding, not as independent evidence for their source claims.
 7. Return or save only the requested substantive artifact or authorized checkpoint bundle, together with the minimal same-source navigation maintenance described above. For a card requested after substantive dialogue, the checkpoint bundle is the linked source record, reading session, and selected card unless the researcher explicitly requests card-only. Do not silently revise research questions, project positions, outlines, drafts, or project status.
 
 ## Researcher Authority
 
-Treat source records, sessions, cards, syntheses, and model interpretations as researcher-reviewable. Verification establishes what a source says or how it can be recovered; it does not make the model's organization the researcher's position.
+Treat source records, sessions, cards, syntheses, and model interpretations as researcher-reviewable. An accepted card is the researcher's current reusable formulation, open to later rereading and revision. When the researcher challenges a card, compare the competing readings and defend the earlier one when its evidence remains stronger; do not change it reflexively or treat acceptance as permanent authority. The researcher decides whether to retain, revise, or suspend their interpretation, while source attribution must remain faithful. Material agent revisions return for researcher review. Verification establishes what a source says or how it can be recovered; it does not make the model's organization the researcher's position.
 
 This skill owns scholarship work. It does not newly analyze the project's empirical objects, decide the research problem, draft manuscript prose, or execute a research plan. It may use researcher-designated questions, plans, drafts, or analysis results as context without modifying them.
