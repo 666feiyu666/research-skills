@@ -1,6 +1,6 @@
 ---
 name: research-reading
-description: Discover, retrieve, verify, closely read, discuss, and synthesize scholarly literature, including sources resolved through Zotero. Use for bibliographic discovery, evidence-state checks, source-grounded reading dialogue, compact source records, optional session or semantic cards, and cross-source synthesis. Do not use to organize the Zotero library, analyze primary research objects, choose the researcher's position, draft manuscript prose, or manage project progress.
+description: Discover, retrieve, verify, closely read, discuss, and synthesize scholarly literature, including sources resolved through Zotero. Use for bibliographic discovery, evidence-state checks, source-grounded reading dialogue, compact source records, optional sessions or semantic cards (source reconstruction or conceptual transfer), and cross-source synthesis. Do not use to organize the Zotero library, analyze primary research objects, choose the researcher's position, draft manuscript prose, or manage project progress.
 ---
 
 # Research Reading
@@ -48,7 +48,7 @@ Treat language tracks as separate dialogue provenance. Do not merge reading sess
 - `reading-dialogue`: answer source-grounded questions in the order they arise;
 - `source-record`: maintain a compact work-level index of identity, access, actual coverage, and links to existing reading artifacts;
 - `session`: preserve an authorized chronological checkpoint from a substantive reading dialogue;
-- `knowledge-card` or `question-card`: preserve one researcher-selected semantic unit or unresolved question;
+- `knowledge-card` or `question-card`: preserve one researcher-selected semantic unit or unresolved question, either about the source or about a reasoned transfer of its concepts;
 - `synthesis`: compare sources around an explicit question without erasing differences or evidence states.
 
 Combine modes only when the request calls for them.
@@ -62,6 +62,12 @@ Reading strategies choose depth and coverage for one work. They are orthogonal t
 - `whole-work outlining` — map the work's central question, chapter-by-chapter route, and argumentative progression at overview depth, capturing main positions without close reconstruction. Use to grasp the work's overall view before or instead of close reading.
 
 A strategy does not by itself authorize a durable artifact. Whole-work outlining may produce a source route map when requested; cross-chapter tracing may land in a requested processed note or a selected knowledge card; close reading usually stays in live dialogue.
+
+## Two Directions of Reading
+
+First reconstruct what the inspected source says and how its argument works. When the researcher brings a source concept to another object or question, distinguish that conceptual transfer from the source reconstruction: identify the source-grounded concept, the researcher's new object or question, the reasoning that connects them, and what remains to be checked. Do not cite the source as evidence for a claim about the new object that the source does not make. A transfer can remain exploratory; it does not by itself establish a project position or authorize new analysis of primary research materials.
+
+These directions are independent of reading strategies and of the knowledge-card/question-card choice. A card may reconstruct the source or preserve a researcher-selected conceptual transfer; either direction may yield a stable relation or an open question. For card selection and structure, use [Source Records, Reading Sessions, and Semantic Cards](references/reading-dialogue-and-cards.md).
 
 ## Zotero Retrieval
 
@@ -97,8 +103,8 @@ Keep the roles distinct:
 
 - a `source-record` owns compact identity, access, actual coverage, and links; it is not a comprehensive summary;
 - a `session` owns chronological dialogue provenance and consequential corrections;
-- a `knowledge-card` owns one stable source-grounded concept, distinction, relation, or argumentative movement selected by the researcher;
-- a `question-card` owns one consequential unresolved question, current support, and a concrete route back into inquiry;
+- a `knowledge-card` owns one researcher-selected stable relation, either reconstructed from the source or developed through an explicit, reviewable conceptual transfer;
+- a `question-card` owns one consequential unresolved question in either direction, current support, and a concrete route back into inquiry;
 - a `processed-note` is an explicitly requested thematic working document;
 - a `synthesis` compares several sources around a stated organizing question.
 

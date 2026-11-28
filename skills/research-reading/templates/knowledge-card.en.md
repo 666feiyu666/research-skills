@@ -1,16 +1,15 @@
 # {{title}}
 
-## Logical skeleton
+Card type: `knowledge-card`
+Card direction: `{{source reconstruction | conceptual transfer}}`
 
-{{problem-or-condition}}
+## Core movement
 
-→ {{key-distinction-or-relation}}
-
-→ {{consequence-or-function}}
+{{For source reconstruction: author's claim → argumentative step → consequence. For conceptual transfer: source concept → reason for applying it to the new object → provisional insight. Keep only the chosen movement.}}
 
 ## Brief development
 
-{{connected-source-grounded-explanation}}
+{{Explain the source basis. For conceptual transfer, distinguish the new object's description and the bridging inference.}}
 
 ## Reading basis and limits
 
@@ -19,3 +18,4 @@
 - Evidence state:
 - Directly inspected portions:
 - Consequential source or interpretation limit:
+- Transfer status and independent evidence needed (if applicable):

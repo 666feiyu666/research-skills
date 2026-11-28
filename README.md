@@ -1,1 +1,3 @@
-本仓库保存一组可独立调用的人文与社会科学研究 Skills，涵盖研究计划与行动记录、文献阅读、材料分析、思考与写作、语言打磨、稿件评审和成果发布。各 Skill 不构成自动流水线，所有实质性输出仍须由研究者审阅确认。
+# Research Skills
+
+This directory contains independently usable skills for humanities and social science research. Their canonical definitions live in each skill's `SKILL.md`; substantive outputs remain subject to researcher review.

@@ -1,5 +1,8 @@
 # {{central-question}}
 
+Card type: `question-card`
+Card direction: `{{source reconstruction | conceptual transfer}}`
+
 ## How the question arose
 
 {{passage-conceptual-tension-experience-or-dialogue-point}}
