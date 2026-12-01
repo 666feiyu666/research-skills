@@ -103,7 +103,7 @@ Keep the roles distinct:
 
 - a `source-record` owns compact identity, access, actual coverage, and links; it is not a comprehensive summary;
 - a `session` owns chronological dialogue provenance and consequential corrections;
-- a `knowledge-card` owns one researcher-selected stable relation, either reconstructed from the source or developed through an explicit, reviewable conceptual transfer;
+- a `knowledge-card` owns one researcher-selected stable unit: for source reconstruction, the selected passage's, chapter's, or argument's core claim and main movement; for conceptual transfer, an explicit, reviewable relation developed from the source;
 - a `question-card` owns one consequential unresolved question in either direction, current support, and a concrete route back into inquiry;
 - a `processed-note` is an explicitly requested thematic working document;
 - a `synthesis` relates designated works or cards around a stated organizing question; when saved, it is a reviewable synthesis note, not a project position;
@@ -111,6 +111,8 @@ Keep the roles distinct:
 Keep the forward movement of every live answer and durable reading artifact free of defensive hedging and expository meta-discourse ("this is not to say…", "it should be noted that…"). When reading basis, coverage, evidence state, access or processing constraints, non-claims, or unresolved unit-level limits must be stated, route them to one dedicated section, normally titled `Reading basis and limits`; do not restate them in an opening, transition, or conclusion. Keep inline only a qualification intrinsic to the source claim or interpretation—one whose removal would change that claim. Omit the limits section when there is no consequential limit to record. Preserve specific source errors and local interpretive uncertainty where they directly affect the claim.
 
 For a card, recover the semantic center from the researcher's dialogue or instruction. If it is absent or materially ambiguous, ask one focused construction question. Do not invent a priority or turn uncertainty into settled knowledge to fill a template.
+
+In a source-reconstruction knowledge card, organize the core around the inspected source's argumentative skeleton at the selected scope. Add clarifications, objections, examples, or follow-up questions from the dialogue only when they materially help recover or test that core; keep their status and relative weight clear. They need not be clarifications, and none is required. See [Source Records, Reading Sessions, and Semantic Cards](references/reading-dialogue-and-cards.md) for the detailed card rule.
 
 Templates in `templates/` and format references are optional. Select their locale variant according to the language decision established by the required workflow above.
 

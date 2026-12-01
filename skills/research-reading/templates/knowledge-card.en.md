@@ -3,13 +3,13 @@
 Card type: `knowledge-card`
 Card direction: `{{source reconstruction | conceptual transfer}}`
 
-## Core movement
+## Core claim and movement
 
-{{For source reconstruction: author's claim → argumentative step → consequence. For conceptual transfer: source concept → reason for applying it to the new object → provisional insight. Keep only the chosen movement.}}
+{{For source reconstruction: reconstruct the selected passage's, chapter's, or argument's central claim and main movement from inspected text, with locators. For conceptual transfer: source concept → reason for applying it to the new object → provisional insight. Keep only the chosen movement.}}
 
-## Brief development
+## Dialogue follow-ups (optional)
 
-{{Explain the source basis. For conceptual transfer, distinguish the new object's description and the bridging inference.}}
+{{Include only a substantive clarification, objection, example, or open question from the dialogue that sharpens or tests the core. Name its actual status; omit this section if none. For conceptual transfer, distinguish the new object's description and the bridging inference in the core.}}
 
 ## Reading basis and limits
 

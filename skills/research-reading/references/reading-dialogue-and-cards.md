@@ -16,7 +16,7 @@ The source record owns source identity and access, actual reading coverage, and 
 
 The session owns chronology and provenance. Preserve the researcher's questions and the answers given at the time. Do not replace that path with a polished summary.
 
-The card owns selective semantic retrieval. It distils one result or question chosen and shaped by the researcher. It does not preserve the whole conversation and cannot replace the source record or session.
+The card owns selective semantic retrieval. It distils one result or question chosen and shaped by the researcher. A source-reconstruction knowledge card preserves the central claim and main argumentative movement of its selected unit; dialogue follow-ups may sharpen that reconstruction but do not supply its skeleton. The card does not preserve the whole conversation and cannot replace the source record or session.
 
 ## Placement of reading basis and limits
 
@@ -89,7 +89,7 @@ The researcher may accept, reject, defer, rename, retype, merge, or split candid
 
 Choose the card's direction separately from its type. `Source reconstruction` preserves what the inspected text claims, distinguishes, or argues, including an explicitly marked interpretation of its argumentative movement. `Conceptual transfer` preserves the researcher's attempt to use a source concept to understand a new object or question. A transfer card must show the source-grounded premise, the new object or question, the reasoning that connects them, and the status of the resulting claim. The source locator supports the premise; it does not, by itself, verify the transfer or establish a fact about the new object. Keep these layers legible even when the final prose is integrated. Record the direction near the top of each new card; do not reclassify existing cards merely to apply this convention.
 
-Use a `knowledge-card` when the selected relation is stable enough to explain independently at its actual evidence level. Use a `question-card` when a consequential ambiguity, disagreement, missing bridge, or evidence need remains open. An interesting application with an untested bridge may be better preserved as a question than as settled knowledge. Recommend no card when the exchange is still local, fragmentary, or not independently useful. Neither card type promotes a conceptual transfer into the researcher's project position or substitutes for new analysis of primary research materials.
+Use a `knowledge-card` when the selected source movement or conceptual-transfer relation is stable enough to explain independently at its actual evidence level. Use a `question-card` when a consequential ambiguity, disagreement, missing bridge, or evidence need remains open. An interesting application with an untested bridge may be better preserved as a question than as settled knowledge. Recommend no card when the exchange is still local, fragmentary, or not independently useful. Neither card type promotes a conceptual transfer into the researcher's project position or substitutes for new analysis of primary research materials.
 
 ## Researcher-shaped semantic center
 
@@ -100,7 +100,7 @@ If the center is missing or materially ambiguous, ask one focused construction q
 - knowledge card: “What relation do you most want this card to clarify?”
 - question card: “What part of this question remains genuinely unresolved for you?”
 
-The researcher owns the semantic center, conceptual priority, retained interpretation, personal significance, and acceptance of model-proposed extensions. The agent may reconstruct, source-check, expose overreach, add verified context and locators, offer alternatives, and improve structure and readability.
+The researcher owns the semantic center, conceptual priority, retained interpretation, personal significance, and acceptance of model-proposed extensions. The agent may reconstruct, source-check, expose overreach, add verified context and locators, offer alternatives, and improve structure and readability. For source reconstruction, use that center to choose the unit and question; recover the unit's movement from the inspected text rather than making a later explanation from the dialogue the source's main claim.
 
 Integrate a confirmed center into the card rather than duplicating it in separate “researcher contribution” and “model refinement” sections. Keep a separate provenance label only when a consequential difference remains unresolved.
 
@@ -108,9 +108,11 @@ Integrate a confirmed center into the card rather than duplicating it in separat
 
 A knowledge card should remain intelligible after the conversation has been forgotten. Its minimal movement depends on its direction:
 
-- `source reconstruction`: state the author's claim or distinction, show the relevant argumentative steps, and locate the inspected passages; distinguish the author's position from the researcher's or model's interpretation;
+- `source reconstruction`: lead with the selected unit's core claim or problem and map its main argumentative movement—what it responds to, the consequential steps or distinctions, and where it arrives—with locators. Keep the author's position distinct from the researcher's or model's interpretation. If the researcher requests a chapter card, reconstruct the chapter's main movement at the agreed depth rather than treating one clarifying exchange as the chapter's skeleton; narrow the scope explicitly if only part of the chapter is selected or inspected;
 - `conceptual transfer`: state the source concept and its locator, identify the new object or question, make the bridging inference visible, and mark the resulting insight as supported, provisional, or still requiring evidence;
 - in either case, preserve enough context to recover the basis and retain an open edge only when it matters.
+
+After the core, add a dialogue clarification, objection, example, or follow-up question only if it materially sharpens, tests, or leaves open that reconstruction. Name it according to what it actually does; a follow-up question may remain unresolved. Keep these additions subordinate to the source's main movement and omit the section when the dialogue adds nothing needed for reuse. The chronological session, rather than the card, retains the full path of questions and answers.
 
 Do not turn a model inference into settled knowledge. If the proposed unit is not yet adequately supported or researcher-shaped, continue the dialogue or use a question card.
 
