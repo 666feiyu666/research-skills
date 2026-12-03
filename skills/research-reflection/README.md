@@ -1,6 +1,6 @@
 # Research Reflection
 
-`research-reflection` helps the researcher understand a project in progress or their developing way of conducting independent inquiry. It can begin from a clear question or an unsettled feeling, without forcing either into a complete account. The [skill definition](SKILL.md) governs the two levels and their review boundaries.
+`research-reflection` helps the researcher understand a project in progress or their developing way of conducting independent inquiry. It can begin from a clear question or an unsettled feeling, without forcing either into a complete account. It also supports open-form project research diaries on request. The [skill definition](SKILL.md) governs the two reflection levels, diary entries, and review boundaries.
 
 ## Two levels
 
@@ -13,4 +13,4 @@ Either level can stand alone. When both are requested, the dialogue may relate t
 
 ## Dialogue and persistence
 
-Reflection normally stays in dialogue. A durable note is saved only at the researcher's request and follows the [reflection storage rules](references/artifacts-and-storage.md). It may identify a possible development direction, but does not silently revise a proposal, manuscript, method, task list, or project status. Project-level conclusions and interpretations of the researcher's practice remain reviewable.
+Reflection normally stays in dialogue. A durable checkpoint or diary entry is saved only at the researcher's request and follows the [reflection storage rules](references/artifacts-and-storage.md). It may identify a possible development direction, but does not silently revise a proposal, manuscript, method, task list, or project status. Project-level conclusions and interpretations of the researcher's practice remain reviewable.

@@ -1,6 +1,6 @@
 ---
 name: research-reflection
-description: Reflect on either a designated research project or phase—its limitations, feasibility, coherence, evidence, method, scope, and consequential changes—or the researcher's developing independent research practice—how they form questions, use theory and materials, handle uncertainty, and understand their capacities, tendencies, and growth edges. Use either mode independently or relate their separate outputs when both are requested. Do not use for manuscript review, source-based reflective essays, primary-material analysis, project-status reporting, psychological profiling, or automatic revision and project management.
+description: Reflect on a designated research project or phase, or on the researcher's developing independent practice. When requested, keep an open-form research diary within the project. Do not use for manuscript review, source-based reflective essays, primary-material analysis, project-status reporting, psychological profiling, or automatic revision and project management.
 ---
 
 # Research Reflection
@@ -15,6 +15,14 @@ Help the researcher understand both the research underway and their evolving way
 Use either mode independently. When the researcher wants both, conduct both reflections while keeping their judgments distinct; saved outputs may link to each other. Do not make every project reflection a judgment about the researcher.
 
 Researcher-development reflection may begin from an intuition, self-description, unease, aspiration, or loosely stated tendency. Do not require an example before engaging. Concrete episodes and repeated patterns can later refine or challenge the reflection; they increase confidence but are not an entry condition.
+
+## Research Diary
+
+A diary entry records the researcher's thinking within a particular project at a particular time. It may include project questions and thoughts about research practice in the same entry. It is an open-form record, not a third reflection level or a formal checkpoint.
+
+Let the conversation determine the entry's voice, length, structure, and degree of editorial help. Preserve the researcher's wording, uncertainty, and changes of mind where they matter. Distinguish model-supplied interpretation when it could otherwise be mistaken for the researcher's settled view. Do not impose a template, infer a stable personal pattern from an entry, or turn it into an argument, plan, or task list.
+
+Save a diary entry only when requested, under the project's `04-research-development/research-diary/` directory. Create that directory with the first entry rather than in advance. Read [Reflection Artifacts and Storage](references/artifacts-and-storage.md) before saving.
 
 ## Reflective Basis and Movement
 
@@ -36,9 +44,9 @@ When the basis is sparse, keep the reflection exploratory rather than refusing i
 
 ## Outputs and Persistence
 
-Default to live reflective dialogue. Save a reflection only when the researcher explicitly requests a durable checkpoint.
+Default to live reflective dialogue. Save a reflection checkpoint or diary entry only when the researcher explicitly requests it.
 
-Before saving, read [Reflection Artifacts and Storage](references/artifacts-and-storage.md). A project reflection and a researcher-development reflection are distinct durable roles. A live dialogue may connect both; when both are saved, make each independently intelligible and link them when the relationship matters.
+Before saving, read [Reflection Artifacts and Storage](references/artifacts-and-storage.md). A project reflection and a researcher-development reflection are distinct checkpoint roles. A live dialogue may connect both; when both are saved as checkpoints, make each independently intelligible and link them when the relationship matters. A requested diary entry follows its own open form.
 
 Do not silently revise a proposal, paper, outline, research question, method, project status, task list, personal preference, or memory. A suggested development direction is an invitation for later inquiry, not a scheduled task or confirmed commitment.
 
