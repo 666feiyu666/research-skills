@@ -3,19 +3,18 @@
 Card type: `knowledge-card`
 Card direction: `{{source reconstruction | conceptual transfer}}`
 
-## Core claim and movement
+## {{source reconstruction: Core claim and movement | conceptual transfer: Central relation and path of inquiry}}
 
-{{For source reconstruction: reconstruct the selected passage's, chapter's, or argument's central claim and main movement from inspected text, with locators. For conceptual transfer: source concept → reason for applying it to the new object → provisional insight. Keep only the chosen movement.}}
+{{Keep only the chosen direction. For source reconstruction: reconstruct the selected passage's, chapter's, or argument's central claim and main movement from inspected text, with locators. For conceptual transfer: begin with the semantic center selected by the researcher (a relation, question, or example), situate the new object, and develop how that center takes shape or changes in the situation; state what the source establishes, with a locator, why its concept applies, and the inference connecting source and object. Distinguish the conceptual relation developed in the dialogue and its degree of certainty from claims about the object that still need independent evidence. Organize the movement around the semantic center rather than a fixed source-concept → application → conclusion sequence.}}
 
 ## Dialogue follow-ups (optional)
 
-{{Include only a substantive clarification, objection, example, or open question from the dialogue that sharpens or tests the core. Name its actual status; omit this section if none. For conceptual transfer, distinguish the new object's description and the bridging inference in the core.}}
+{{Include only a clarification, objection, example, or open question that does not constitute the core movement but helps test it. Name its actual status. Integrate any clarification, counterexample, or correction that changes the center into the section above; leave other dialogue in the reading session. Omit this section when no substantive follow-up is needed.}}
 
 ## Reading basis and limits
 
 - Source and locator: {{reference-and-locator}}
 - Related session: {{link-if-applicable}}
-- Evidence state:
-- Directly inspected portions:
+- Source evidence state and directly inspected portions:
 - Consequential source or interpretation limit:
-- Transfer status and independent evidence needed (if applicable):
+- Basis for describing the new object and independent evidence still needed (for conceptual transfer):
